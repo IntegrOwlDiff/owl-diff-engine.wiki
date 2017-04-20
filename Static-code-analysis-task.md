@@ -43,6 +43,7 @@ Simple code duplication that had to be cleaned up. Merged switch cases together 
 And also merged some if-s using the || and && operators.  
 
 LászlóRigó:
+
 It would be better to have NullObjects than returning and checking the null values in getMatchingSourceEntity()
 
 We should write tests to improve the code coverage, there are functions that are not called (getStats, getMatchingSourceEntity)
