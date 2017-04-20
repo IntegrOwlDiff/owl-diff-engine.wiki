@@ -4,7 +4,7 @@ This is a university project at BME, in subject Integration and Verification Tec
 
 #### There are two groups of tasks.
 
-First is CI and static code verification, and we choosed two task:
+First is CI and static code verification, and we choosed this two task:
 
 * [Static code analysis](https://github.com/IntegrOwlDiff/owl-diff-engine/wiki/Static-code-analysis-task)
 * [Manual code review](https://github.com/IntegrOwlDiff/owl-diff-engine/wiki/Manual-code-review-task)
