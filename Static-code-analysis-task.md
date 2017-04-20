@@ -44,7 +44,7 @@ And also merged some if-s using the || and && operators.
 
 LászlóRigó:
 
-*Util.java:**
+**Util.java:**
 
 It would be better to have NullObjects than returning and checking the null values in getMatchingSourceEntity()
 
