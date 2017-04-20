@@ -4,7 +4,7 @@ AndrásJánoky:
 
 After running Statis Code Analysis programs (FindBugs, SonarLint) we found that the project has many smells, and also bugs that require attention. I fixed a few I was able to.
 
-**CompareNames.java**
+*CompareNames.java*  
 Not much to do here, only a single performance issue, an empty string was initialized as  
 `    String result = new String();`  
 Taking up extra memory space instead of using the existing empty string.  
@@ -15,14 +15,14 @@ One of the foreaches was not guarded against possible null pointer exceptions:
 `for (File f : root.listFiles()) {`  
 `files.add(f);`  
 As root.listFiles() can return an empty File, which then produces a null pointer exception, so I embedded it in an if   case.  
-`    if(root.listFiles() != null) {   `
-`      File[] filePaths = root.listFiles();  `
-       `if (filePaths != null) {  `
-          `for (File f : filePaths) {  `
-            `files.add(f);  `
-          `}  `
-       `}  `
-    `}  `
+`    if(root.listFiles() != null) { `  
+`      File[] filePaths = root.listFiles();  `  
+       `if (filePaths != null) {  `  
+          `for (File f : filePaths) {  `  
+            `files.add(f);  `  
+          `}  `  
+       `}  `  
+    `}  `  
 
 **Engine.java**
 Most of it here was simple code duplication and unnecessary type declaration.  
