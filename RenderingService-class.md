@@ -23,7 +23,7 @@ And it can create OWL entities from rendering strings.
 * getRenderer, which returns a renderer object
 
 
-I think there is some code which ar not the best.
+I think there is some code which are not the best.
 
 
 _Inner class WriterDelegate is useless_
