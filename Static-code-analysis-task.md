@@ -4,7 +4,7 @@ AndrásJánoky:
 
 After running Statis Code Analysis programs (FindBugs, SonarLint) we found that the project has many smells, and also bugs that require attention. I fixed a few I was able to.
 
-*CompareNames.java*  
+**CompareNames.java**  
 Not much to do here, only a single performance issue, an empty string was initialized as  
 `    String result = new String();`  
 Taking up extra memory space instead of using the existing empty string.  
