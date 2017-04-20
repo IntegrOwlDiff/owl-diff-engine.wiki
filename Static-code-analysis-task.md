@@ -3,11 +3,13 @@ Static code analysis
 AndrásJánoky:
 
 After running Statis Code Analysis programs (FindBugs, SonarLint) we found that the project has many smells, and also bugs that require attention. I fixed a few I was able to.
+
 **CompareNames.java**
 Not much to do here, only a single performance issue, an empty string was initialized as 
     String result = new String();
 Taking up extra memory space instead of using the existing empty string.
     String result = "";
+
 **ChebiCheck.java**
 One of the foreaches was not guarded against possible null pointer exceptions:
 for (File f : root.listFiles()) {
@@ -21,6 +23,7 @@ As root.listFiles() can return an empty File, which then produces a null pointer
 		}
 	}
     }
+
 **Engine.java**
 Most of it here was simple code duplication and unnecessary type declaration.
 For example
@@ -31,6 +34,7 @@ One bug that might have caused problems in the future is this block:
     catch (Error | Exception e) {
 Errors should never be caught, because for some errors (out of memory error) the application must not try to recover.
     catch (Exception e) should be used.
+
 **EntityBasedDiff.java**
 Simple code duplication that had to be cleaned up. Merged switch cases together that do the same:
     case1:
