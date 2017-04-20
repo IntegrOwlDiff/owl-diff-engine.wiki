@@ -38,4 +38,4 @@ _TargetNameToEntityMap object is never really used_
 
 So it is used only in method `public OWLEntity getTargetEntityByRendering(String rendering)`.
 The first line of this checks, if it is null or not. If it is, than the method initializes it, and fill it with values from the engine.
-But this field is only used in this method, so it could be csak a variable in the scope of this method.
+But this field is only used in this method, so it could be just a variable in the scope of this method.
