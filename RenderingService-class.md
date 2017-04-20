@@ -29,6 +29,7 @@ I think there is some code which are not the best.
 _Inner class WriterDelegate is useless_
 
 It contains a StringWriter object, and it extends Writer class. In every overrided method it only call the same method in the StringWriter object, but it doesn't add only one extra functionality, it has a reset method. This inner class is private and used only in RenderingService class. I looked over all the usages if it, and I see, that the class could use a simple StringWriter objet instead of this WriterDelegate, and a simple reset method.
+I made the changes and created a [pull request](https://github.com/IntegrOwlDiff/owl-diff-engine/pull/15) for it.
 
 _ManchesterOWLSyntaxObjectRenderer class is deprecated_
 
