@@ -1,4 +1,3 @@
-![](http://imgur.com/udHwlmj)
 
 Bad Practices
 
@@ -10,7 +9,9 @@ Internationalization
 
 They used a default encoding, which calls a method that performs a byte to String conversion, and assumes tha the default platform encoding is suitable.
 The call :
+ 
 BufferedReader factoryReader = new BufferedReader(new InputStreamReader(url.openStream()));
+
 Is basically 100% percent equals to the one that is on Oracle's website
 "https://docs.oracle.com/javase/tutorial/networking/urls/readingURL.html"
 
