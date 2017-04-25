@@ -1,4 +1,4 @@
-Jánoky András: 
+András Jánoky:
 
 Bad Practices
 
