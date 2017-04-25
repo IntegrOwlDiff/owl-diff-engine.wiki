@@ -1,5 +1,7 @@
 András Jánoky:
 
+![The findBugs output](https://github.com/IntegrOwlDiff/owl-diff-engine/blob/master/outputscreenshot/output.JPG)
+
 Bad Practices
 
 The first two "Problems with implementation of equals()" is because they used the @Override to override the default compareTo method, but they did not override the equals() method, so the two can give back conflicting information, as compareTo should only return 0 if equals() returns true. If you override the one but not the other there Might be conflicts which can cause problems.
