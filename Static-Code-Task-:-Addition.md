@@ -1,4 +1,4 @@
-![The output](http://imgur.com/udHwlmj)
+![](http://imgur.com/udHwlmj)
 
 Bad Practices
 
