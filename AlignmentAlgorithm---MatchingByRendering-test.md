@@ -7,9 +7,9 @@ The first half of the test is creating an Engine. Add to alignment algorithms th
         	`assertEquals(expectedPrior,algorithm.getPriority());`
         	`assertEquals(AlignmentAggressiveness.MODERATE,algorithm.getAggressiveness());`
         	`String expectedName = "Match By Rendering";`
-        	`assertEquals(expectedName,algorithm.getAlgorithmName()); 
+        	`assertEquals(expectedName,algorithm.getAlgorithmName());`
 
-`
+
 I load MatchByRendering ontology, wich i created for this test.
 The algorhitm should find for every entity a matching entity. So the second part of test is checking that. First i get the differnce map and than i get the unmatched source entities which should be an empty set.
 
