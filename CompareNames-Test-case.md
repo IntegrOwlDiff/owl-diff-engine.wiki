@@ -1,5 +1,5 @@
 # The tested methods
-I created a test case that checks the functionality of the CompareNames.closeEnough(str1, str2) method.
+I created a test case that checks the functionality of the `CompareNames.closeEnough(str1, str2)` method.
 This should return true if the two strings in the parameter are "close enough" to each other. This is useful to filter out typos from the input. Here is the code of the tested methods:
 
 ```
@@ -77,4 +77,5 @@ Before every assert I assign values to the string variables. In the first three 
 * at first the two strings are the same
 * at the second one only the last character is different
 * at the third one the last two characters are different.
+
 In the last case, the last three characters are not the same, so the are not "close enough" to each other, it is not considered as a typo.
